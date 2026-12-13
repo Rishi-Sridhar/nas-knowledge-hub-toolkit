@@ -1,0 +1,4 @@
+{"id":"doc-refresh","title":"Refresh procedure","text":"Validate source records before building a new index generation."}
+{"id":"doc-recovery","title":"Recovery procedure","text":"Switch back to the previous accepted generation if lookup fails."}
+{"id":"doc-access","title":"Read-only search access","text":"Give search and MCP callers read access to accepted documents."}
+
